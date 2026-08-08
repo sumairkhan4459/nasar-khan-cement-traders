@@ -26,6 +26,9 @@ export const metadata: Metadata = {
     "paints Thukkuguda",
     "plumbing hardware Thukkuguda",
   ],
+    verification: {
+    google: "3lNqDifoVHwNkVzQKygJd-zhSuLEizdeK28XJbeznpU",
+  },
 };
 
 export default function RootLayout({
